@@ -1,0 +1,12 @@
+{
+  "name": "lab2-project-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Лабораторная работа № 2. Обработка результатов контрольной работы",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node main.js",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=20" }
+}
